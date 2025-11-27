@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Bora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <div id="hero">
+        <div class="marquee-container">
+            <div class="marquee-content" id="marquee-content">
+                </div>
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="floating-element" style="top: 10%; left: 10%;">🐱</div>
+        <div class="floating-element" style="top: 20%; right: 15%;">👮‍♀️</div>
+        <div class="floating-element" style="bottom: 15%; left: 20%;">🎂</div>
+        <div class="floating-element" style="bottom: 10%; right: 10%;">💜</div>
+        <div class="floating-element" style="top: 50%; left: 5%;">🚓</div>
+
+        <h1 class="script-font">Feliz Cumpleaños Bora</h1>
+        <button id="enter-btn" class="enter-btn">Entrar al Regalo</button>
+    </div>
+
+    <div id="main-content">
+
+        <section id="game-section">
+            <h2> Juego Boro: Adivina la Fecha</h2>
+            <div class="game-container">
+                <img id="game-img" src="" alt="Foto misteriosa" class="game-img">
+                <div class="game-controls">
+                    <label for="game-date">¿Cuándo nos sacamos esta foto?</label>
+                    <input type="date" id="game-date">
+                    <button id="check-date-btn" class="check-btn">Comprobar</button>
+                    <p id="game-feedback"></p>
+                    <button id="next-game-img" class="check-btn" style="display:none; background-color: #9c80a1;">Otra
+                        foto</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery-section">
+            <h2>Nuestra Galeria 📸</h2>
+            <div class="gallery-grid" id="gallery-grid">
+                </div>
+        </section>
+
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img-container">
+                    <img id="modal-img" src="" alt="Foto ampliada">
+                </div>
+                <p id="modal-text" class="modal-text"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
